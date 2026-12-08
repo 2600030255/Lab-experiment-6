@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online Food Delivery System — load available restaurants, food categories, and locations dynamically from JSON.">
+  <title>Online Food Delivery System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <p class="eyebrow">Fresh Meals · Fast Delivery</p>
+        <h1>Online Food Delivery System</h1>
+        <p class="subtitle">Browse restaurants, check food categories, and view delivery locations.</p>
+      </div>
+      <button id="load-restaurants-btn" type="button" class="btn-load">
+        Load Restaurants
+      </button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="restaurants-section" aria-labelledby="restaurants-heading">
+      <div class="section-header">
+        <h2 id="restaurants-heading">Available Restaurants</h2>
+        <span id="restaurant-count" class="count-badge">0 restaurants loaded</span>
+      </div>
+
+    
+      <div id="status-message" class="status-banner status-banner--info" role="status" aria-live="polite">
+        Click <strong>Load Restaurants</strong> to fetch restaurant details from <code>restaurants.json</code>.
+      </div>
+
+      
+      <div id="restaurant-list" class="restaurant-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Lab Experiment 6 · Online Food Delivery System (Fetch API, <code>async/await</code>, <code>try...catch</code>)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
